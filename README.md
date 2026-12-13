@@ -12,7 +12,7 @@ Your game character reviews how you play, Yelp-style: forty-seven deaths to the 
 python3 main.py
 ```
 
-Design note: A game character's one-star Yelp review of its player. Built for this bounty in one sitting, kept deliberately small and self-contained so the entry does exactly what the brief asks and nothing it does not.
+Design note: A game character's one-star Yelp review of its player. Three specific grievances — the same spike pit, the hoarded potions, the skipped backstory — land harder than a generic complaint about dying a lot.
 
 ---
 
